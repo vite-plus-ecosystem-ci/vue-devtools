@@ -43,8 +43,8 @@ catalog:
   taze: ^21.3.0
   typescript: ^6.0.3
   unocss: ^66.13.0
-  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
-  vite-plus: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8
+  vite-plus: 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8
   vitest: 5.1.2
   vue: ^3.5.45
   vue-tsc: ^3.3.14
