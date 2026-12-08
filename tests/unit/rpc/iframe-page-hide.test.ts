@@ -1,4 +1,4 @@
-import { afterEach, describe, expect, it } from 'vitest'
+import { afterEach, describe, expect, it } from 'vite-plus/test'
 import type { DevtoolsRpcClient } from '../../../packages/kit/src/rpc/client'
 import type { DevtoolsRpcServer } from '../../../packages/kit/src/rpc/server'
 import type { DevtoolsRuntime } from '../../../packages/kit/src/runtime/runtime'

@@ -1,5 +1,5 @@
 import { effectScope, type EffectScope } from 'vue'
-import { afterEach, beforeEach, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, expect, it, vi } from 'vite-plus/test'
 import type { DevtoolsRpcClient } from '../../../packages/kit/src/rpc/client'
 import { createDevtoolsTimeline } from '../../../packages/client/src/composables/devtools-timeline'
 

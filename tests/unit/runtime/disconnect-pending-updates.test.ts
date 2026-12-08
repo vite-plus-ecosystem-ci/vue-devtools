@@ -1,4 +1,4 @@
-import { expect, it, onTestFinished, vi } from 'vitest'
+import { expect, it, onTestFinished, vi } from 'vite-plus/test'
 import { createDevtoolsKit } from '../../../packages/kit/src/kit'
 import { createComponentTreeFixture } from '../../fixtures'
 import { createRpcChannelPair } from '../../helpers/rpc-channel'
