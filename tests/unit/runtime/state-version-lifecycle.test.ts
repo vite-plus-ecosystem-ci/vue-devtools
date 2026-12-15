@@ -1,4 +1,4 @@
-import { expect, it, vi } from 'vitest'
+import { expect, it, vi } from 'vite-plus/test'
 import { createDevtoolsKit } from '../../../packages/kit/src/kit'
 import { createDevtoolsRuntime } from '../../../packages/kit/src/runtime/runtime'
 import { createComponentTreeFixture } from '../../fixtures'
