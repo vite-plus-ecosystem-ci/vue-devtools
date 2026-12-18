@@ -1,4 +1,4 @@
-import { afterEach, expect, it, vi } from 'vitest'
+import { afterEach, expect, it, vi } from 'vite-plus/test'
 import type { ComponentSnapshot } from '../../../packages/kit/src/runtime/registry'
 import type { ComponentTreePatch } from '../../../packages/kit/src/protocol'
 import { createDevtoolsRuntime } from '../../../packages/kit/src/runtime/runtime'

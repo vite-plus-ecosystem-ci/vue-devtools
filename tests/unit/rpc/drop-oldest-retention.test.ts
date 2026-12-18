@@ -1,5 +1,5 @@
 import { queryObjects } from 'node:v8'
-import { expect, it, vi } from 'vitest'
+import { expect, it, vi } from 'vite-plus/test'
 import { createRuntimeEventBuffer } from '../../../packages/kit/src/rpc/event-buffer'
 import { resolveRuntimeBudget } from '../../../packages/kit/src/runtime/budget'
 import { createRuntimePerformanceMonitor } from '../../../packages/kit/src/runtime/performance'

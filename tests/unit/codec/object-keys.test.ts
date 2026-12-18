@@ -1,4 +1,4 @@
-import { expect, it } from 'vitest'
+import { expect, it } from 'vite-plus/test'
 import { encodeValue } from '../../../packages/kit/src/codec/encode'
 
 it('counts enumerable strings at the depth limit without reading values', () => {
