@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-import { afterEach, beforeEach, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, expect, it, vi } from 'vite-plus/test'
 import { flushPromises } from '@vue/test-utils'
 import { createDevtoolsKit, type DevtoolsKit } from '../../../packages/kit/src/kit'
 import { installDevtoolsHook } from '../../../packages/kit/src/hook/install'

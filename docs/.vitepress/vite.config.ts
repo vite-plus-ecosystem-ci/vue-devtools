@@ -1,7 +1,7 @@
 import { fileURLToPath } from 'node:url'
 import UnoCSS from 'unocss/vite'
 import Components from 'unplugin-vue-components/vite'
-import { defineConfig } from 'vite'
+import { defineConfig } from 'vite-plus'
 import { groupIconVitePlugin } from 'vitepress-plugin-group-icons'
 
 export default defineConfig({

@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-import { expect, it, vi } from 'vitest'
+import { expect, it, vi } from 'vite-plus/test'
 import { createDevtoolsRuntime } from '../../../packages/kit/src/runtime/runtime'
 import { createComponentTreeFixture, createKeepAliveFixture } from '../../fixtures/runtime'
 

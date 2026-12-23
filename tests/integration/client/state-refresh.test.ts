@@ -8,7 +8,7 @@ import type {
   RuntimeQuery,
 } from '../../../packages/kit/src/runtime/types'
 import { flushPromises, mount } from '@vue/test-utils'
-import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vite-plus/test'
 import { createDevtoolsRuntime } from '../../../packages/kit/src/runtime/runtime'
 import { createComponentTreeFixture } from '../../fixtures/runtime'
 

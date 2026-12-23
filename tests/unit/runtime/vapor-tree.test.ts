@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 
-import { expect, it } from 'vitest'
+import { expect, it } from 'vite-plus/test'
 import { getRootNodesFromInstance } from '../../../packages/kit/src/runtime/component-inspector'
 import { RuntimeRegistry } from '../../../packages/kit/src/runtime/registry'
 import { createVaporTreeFixture } from '../../fixtures/runtime'

@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 
 import { computed, createApp, defineComponent, h, proxyRefs, version } from 'vue'
-import { afterEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vite-plus/test'
 import * as Vue36 from 'vue-3.6/dist/vue.runtime-with-vapor.esm-browser.js'
 import type { ComponentStateSnapshotMessage } from '../../../packages/kit/src/protocol'
 import type { DevtoolsRuntime } from '../../../packages/kit/src/runtime/runtime'

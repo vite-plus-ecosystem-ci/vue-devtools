@@ -7,7 +7,7 @@ import type {
 import type { InstalledDevtoolsHook } from '../../../packages/kit/src/hook/install'
 import type { DevtoolsRuntime } from '../../../packages/kit/src/runtime/runtime'
 import { compileFunction } from 'node:vm'
-import { afterEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vite-plus/test'
 import { compileTemplate } from 'vue-3.6/compiler-sfc'
 import ts from 'typescript'
 import * as Vue from 'vue-3.6/dist/vue.runtime-with-vapor.esm-browser.js'

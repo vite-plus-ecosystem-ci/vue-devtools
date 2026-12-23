@@ -1,5 +1,5 @@
 import { strict as assert } from 'node:assert'
-import { it } from 'vitest'
+import { it } from 'vite-plus/test'
 import { createDevtoolsRuntime } from '../../../packages/kit/src/runtime/runtime'
 import { createComponentTreeFixture, createKeepAliveFixture } from '../../fixtures/runtime'
 

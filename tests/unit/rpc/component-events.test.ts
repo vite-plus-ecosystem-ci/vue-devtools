@@ -1,4 +1,4 @@
-import { expect, it } from 'vitest'
+import { expect, it } from 'vite-plus/test'
 import { createComponentEventFilter } from '../../../packages/kit/src/rpc/component-events'
 import { createDevtoolsRuntime } from '../../../packages/kit/src/runtime/runtime'
 import type { RuntimeDomainEvent } from '../../../packages/kit/src/runtime/types'
